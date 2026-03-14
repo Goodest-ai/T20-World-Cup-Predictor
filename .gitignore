@@ -1,0 +1,38 @@
+# Data files (too large for git)
+t20wc_predictor/data/raw/
+t20wc_predictor/data/processed/
+t20wc_predictor/data/models/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env
+
+# Pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
